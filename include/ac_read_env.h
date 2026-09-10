@@ -2,11 +2,11 @@
  *                                                                        *
  *  Algorithmic C (tm) Simulation Utilities                               *
  *                                                                        *
- *  Software Version: 2026.2                                              *
+ *  Software Version: 2026.3                                              *
  *                                                                        *
- *  Release Date    : Tue Jun 30 15:28:13 PDT 2026                        *
+ *  Release Date    : Wed Sep  2 20:17:10 PDT 2026                        *
  *  Release Type    : Production Release                                  *
- *  Release Build   : 2026.2.1                                            *
+ *  Release Build   : 2026.3.0                                            *
  *                                                                        *
  *  Copyright 2020 Siemens                                                *
  *                                                                        *
@@ -34,6 +34,7 @@
 // Description: Provides routines to query the process environment to extract values
 //
 // Revision History:
+//    2026.3 - Added read_char().
 //    1.2.0 - Initial version
 //*****************************************************************************************
 
@@ -59,6 +60,12 @@ namespace ac_env
 #else
     return std::stoi(opt);
 #endif
+  }
+  inline char read_char(const char *optionName, char defaultValue = 0)
+  {
+    char *value = getenv(optionName);
+    if (!value || (value[0]=='\0') ) { return defaultValue; }
+    return value[0];
   }
   inline bool read_bool(const char *optionName, bool defaultValue = false)
   {

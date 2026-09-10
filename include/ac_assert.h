@@ -2,11 +2,11 @@
  *                                                                        *
  *  Algorithmic C (tm) Simulation Utilities                               *
  *                                                                        *
- *  Software Version: 2026.2                                              *
+ *  Software Version: 2026.3                                              *
  *                                                                        *
- *  Release Date    : Tue Jun 30 15:28:13 PDT 2026                        *
+ *  Release Date    : Wed Sep  2 20:17:10 PDT 2026                        *
  *  Release Type    : Production Release                                  *
- *  Release Build   : 2026.2.1                                            *
+ *  Release Build   : 2026.3.0                                            *
  *                                                                        *
  *  Copyright 2020 Siemens                                                *
  *                                                                        *
@@ -144,10 +144,6 @@ extern void mc_testbench_ac_assert_fail();
 
 // Define a version macro for backward compatibility if required
 #define AC_ASSERT_VER 2
-
-// For backward compatibility with pre-2025.3 releases:
-// (this will be removed in a future release but can be manually supplied by the end user at that time)
-#define AC_COVER_REDEF 1
 
 #ifdef __AC_NAMESPACE
 namespace __AC_NAMESPACE {
