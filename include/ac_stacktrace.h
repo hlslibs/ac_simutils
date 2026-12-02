@@ -2,11 +2,11 @@
  *                                                                        *
  *  Algorithmic C (tm) Simulation Utilities                               *
  *                                                                        *
- *  Software Version: 2026.3                                              *
+ *  Software Version: 2026.4                                              *
  *                                                                        *
- *  Release Date    : Tue Nov 17 15:08:29 PST 2026                        *
+ *  Release Date    : Sun Nov 29 00:45:55 PST 2026                        *
  *  Release Type    : Production Release                                  *
- *  Release Build   : 2026.3.2                                            *
+ *  Release Build   : 2026.4.0                                            *
  *                                                                        *
  *  Copyright 2022 Siemens                                                *
  *                                                                        *
